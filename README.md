@@ -11,14 +11,16 @@ inspect, tested against failure modes, and explicit about their limits.
 A source-grounded Python agent that wraps an OpenAI-compatible model in a
 deterministic CiteGuard gate. Rejected drafts receive structured findings and
 are revised within a bounded budget; a passing report carries its citations,
-quotes, audit, and attempt history.
+quotes, audit, and attempt history. Includes a four-case evaluation harness
+with a reproducible scripted baseline and live-endpoint reporting for gate
+pass rate, repair behavior, token usage, and timing.
 
-`39 tests` · `bounded revisions` · `offline WHO demo` · `MIT`
+`53 tests` · `evaluation harness` · `bounded revisions` · `offline WHO demo` · `MIT`
 
 [![TraceResearch CI](https://github.com/Progress-hjp/trace-research/actions/workflows/ci.yml/badge.svg)](https://github.com/Progress-hjp/trace-research/actions/workflows/ci.yml)
 [Repository](https://github.com/Progress-hjp/trace-research) ·
 [Demo run](https://github.com/Progress-hjp/trace-research/tree/main/examples/who-activity-run) ·
-[v1.0.1 release](https://github.com/Progress-hjp/trace-research/releases/tag/v1.0.1)
+[v1.1.0 release](https://github.com/Progress-hjp/trace-research/releases/tag/v1.1.0)
 
 [![TraceResearch demo](https://raw.githubusercontent.com/Progress-hjp/trace-research/main/docs/demo-poster.png)](https://github.com/Progress-hjp/trace-research)
 
