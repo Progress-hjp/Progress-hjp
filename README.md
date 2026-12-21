@@ -5,6 +5,23 @@ inspect, tested against failure modes, and explicit about their limits.
 
 ## Featured projects
 
+### [TraceResearch](https://github.com/Progress-hjp/trace-research)
+
+**An evidence-first research agent loop: plan → draft → audit → repair.**
+A source-grounded Python agent that wraps an OpenAI-compatible model in a
+deterministic CiteGuard gate. Rejected drafts receive structured findings and
+are revised within a bounded budget; a passing report carries its citations,
+quotes, audit, and attempt history.
+
+`39 tests` · `bounded revisions` · `offline WHO demo` · `MIT`
+
+[![TraceResearch CI](https://github.com/Progress-hjp/trace-research/actions/workflows/ci.yml/badge.svg)](https://github.com/Progress-hjp/trace-research/actions/workflows/ci.yml)
+[Repository](https://github.com/Progress-hjp/trace-research) ·
+[Demo run](https://github.com/Progress-hjp/trace-research/tree/main/examples/who-activity-run) ·
+[v1.0.1 release](https://github.com/Progress-hjp/trace-research/releases/tag/v1.0.1)
+
+[![TraceResearch demo](https://raw.githubusercontent.com/Progress-hjp/trace-research/main/docs/demo-poster.png)](https://github.com/Progress-hjp/trace-research)
+
 ### [CiteGuard](https://github.com/Progress-hjp/citeguard)
 
 **Evidence integrity for AI-written research.** A portable Agent Skill plus a
@@ -46,12 +63,14 @@ five risky script patterns for human review without executing reviewed code.
 
 ## 中文简介
 
-我专注于为 AI Agent 构建可信、可检验的工程工具。目前开源了
-[CiteGuard](https://github.com/Progress-hjp/citeguard)（研究报告引用与证据完整性校验
-Agent Skill + 离线 CLI）和 [SkillCheck](https://github.com/Progress-hjp/skillcheck)
-（Agent Skill 质量检查器 + GitHub Action）。两者均采用 MIT 许可证，强调离线可复现、
-明确的能力边界、自动化测试与清晰的文档。
+我专注于为 AI Agent 构建可信、可检验的工程工具。目前开源了三个互补的项目：
+[TraceResearch](https://github.com/Progress-hjp/trace-research)（计划→起草→审计→修复的
+端到端研究 Agent）、[CiteGuard](https://github.com/Progress-hjp/citeguard)（研究报告引用
+与证据完整性校验 Agent Skill + 离线 CLI）和
+[SkillCheck](https://github.com/Progress-hjp/skillcheck)（Agent Skill 质量检查器 +
+GitHub Action）。三者均采用 MIT 许可证，强调离线可复现、明确的能力边界、自动化测试
+与清晰的文档。
 
 ## Feedback
 
-Thoughtful issues and suggestions are welcome in either repository.
+Thoughtful issues and suggestions are welcome in any repository.
